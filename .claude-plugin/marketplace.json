@@ -1,0 +1,15 @@
+{
+  "name": "weir-ai",
+  "owner": {
+    "name": "WEIR AI",
+    "email": "support@weir.ai"
+  },
+  "description": "Official WEIR AI plugins for Claude.",
+  "plugins": [
+    {
+      "name": "weir-ai",
+      "source": "./",
+      "description": "WEIR AI identity-rights tools for Claude."
+    }
+  ]
+}

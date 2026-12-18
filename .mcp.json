@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "weir-ai": {
+      "type": "http",
+      "url": "https://wapi.weir.ai/mcp"
+    }
+  }
+}
