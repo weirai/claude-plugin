@@ -1,6 +1,6 @@
 {
   "name": "weir-ai",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Check whether a real person's name, image or likeness can be used, read published license terms, review detected mentions, draft takedowns for a person to submit, and summarize a talent roster on WEIR AI.",
   "author": {
     "name": "WEIR AI",
